@@ -13,7 +13,7 @@
 5. **Frame rate:** does the system run at 50 Hz or 60 Hz? Which frame rate should the file be: 25, 30, 50 or 60 fps?
 6. **File format:** which format plays best on your system (MP4 with H.264, MP4 with H.265/HEVC, or MOV with ProRes)? Is there a maximum file size or bitrate?
 7. **Colour:** is the screen standard (SDR) or HDR? (We will deliver SDR, Rec.709, unless you need otherwise.)
-8. **Sound:** should the sound be inside the video file, or delivered as a separate audio file too? Is the hall's sound stereo or mono? Do you have a preferred loudness level (for example −16 or −23 LUFS)?
+8. **Sound:** the sound will be inside the video file (the standard way), and we will also include a separate copy of the sound (WAV) as a backup. Is the hall's sound system stereo or mono? Do you have a preferred loudness level (for example −16 or −23 LUFS)?
 9. **One file or several:** do you want one single file (our film → the real proposal footage → the closing card with our names and the date), or separate files?
 10. **Start and end:** should the file begin and end with a few seconds of black, or with a still image (for example our names)? If you want a still image, at what resolution?
 11. **Other screens:** will the video also play on other screens (side screens, foyer TVs)? If so, please give their resolution and shape too, so we can prepare a version for each.
