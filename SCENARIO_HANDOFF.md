@@ -1061,6 +1061,7 @@ Soft cream/white background (or a softly blurred still from the real footage). *
 - Put each piece on the 2-second grid of §13. Continuous takes span their segments uncut.
 - One warm, soft, consistent grade across the film; light film grain added in the edit; skin tones natural.
 - Export: 1920×1080, 24 fps, H.264 CRF 17, `yuv420p`, AAC 192k, `-movflags +faststart`. Keep a ProRes or CRF 12 master as well.
+- **Venue playback version:** the film plays on the screen in the Segah hall at Four Seasons Baku. Before the final export, read the venue's answers to `VENUE_TECH_QUESTIONS.md` and make a playback file that matches their system: resolution, aspect (black bars, never stretched), frame rate (for 50 Hz systems, export 25 or 50 fps; for 60 Hz, 24p with pulldown or 30/60 fps), codec and container, file system, and loudness. Make one single file (film → real proposal footage → closing card) with a few seconds of black at each end. Bring 2–3 versions and a backup USB to the on-site test.
 
 ---
 
